@@ -16,7 +16,7 @@ Python, FastAPI, OpenRouter, tool calling
 Agent that turns a research paper and a short learning brief into an offline interactive page. The generated code is executed in V8 against tests taken from the brief, and repairs are kept only if they reduce the error score.
 Python, LLM agents, V8
 
-**[Beqaa crop mapping and channel charting](https://github.com/Ahmad860187/VIP2026)** (research notebooks)
+**[Beqaa crop mapping and channel charting](https://github.com/Ahmad860187/crop-mapping-and-channel-charting)** (research notebooks)
 Crop-category classification in the Beqaa valley from Sentinel-2 time series with a spatial-block split, plus LTE channel charting with learned distance metrics.
 Earth Engine, LightGBM, PyTorch
 
@@ -24,7 +24,7 @@ Earth Engine, LightGBM, PyTorch
 Pharmacy ordering app for patients, pharmacists and drivers. I wrote the original Express backend and the PostgreSQL data layer.
 React, TypeScript, Express, PostgreSQL
 
-**[Clean Break MCP server](https://github.com/Ahmad860187/EECE503P--Assignment-5)**
+**[Clean Break MCP server](https://github.com/Ahmad860187/clean-break-mcp-server)**
 MCP server with quote, booking and planning tools for a small moving company, and a terminal agent that uses them. The tools are covered by pytest.
 FastMCP, OpenAI Agents SDK, Gemini
 
