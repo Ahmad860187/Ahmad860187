@@ -16,7 +16,7 @@ Python, FastAPI, OpenRouter, tool calling
 Agent that turns a research paper and a short learning brief into an offline interactive page. The generated code is executed in V8 against tests taken from the brief, and repairs are kept only if they reduce the error score.
 Python, LLM agents, V8
 
-**[Crop type classification](https://github.com/Ahmad860187/CROP-KINDS-IMAGE-DETECTION-BASED-ON-SATELLITE-IMAGES)** (satellite imagery)
+**[Crop type classification](https://github.com/Ahmad860187/crop-type-classification)** (satellite imagery)
 Classifies the crop in each field from a season of Sentinel-2 images (Sen4AgriNet, Catalonia 2020). Each parcel's band and NDVI time series is summarized into 21 features for a Random Forest over 18 crop classes.
 Python, scikit-learn, pandas, netCDF4
 
